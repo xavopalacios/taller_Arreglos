@@ -50,7 +50,7 @@ pintarArregloDerecha = function () {
 
         contenidoHTML += "<tr>" +
             "<td>" +
-            "<button class='btn-mover' onclick='moverHaciaDerecha(" + i + ")'>⬅</button>" +
+            "<button class='btn-mover' onclick='moverHaciaIzquierda(" + i + ")'>⬅</button>" +
             "</td>" +
             "<td>" + edad + "</td>" +
             "<td>" +
